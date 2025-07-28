@@ -7,11 +7,11 @@ The project aims to showcase core blockchain concepts in an interactive and educ
 
 Explore the sections below to learn more about each component of the system:
 
-- [Block](Block.md) — Detailed explanation of the block structure and its components  
-- [Blockchain](Blockchain.md) — How blocks are linked, mining process, and chain management  
-- [Transaction](Transaction.md) — UTXO model, creating and validating transactions  
-- [Wallet](Wallet.md) — Key generation, addresses, and transaction signing  
-- [P2P Network Simulation](P2P_Simulation.md) — Overview of the simulated peer-to-peer network and node synchronization  
+- [Block](Block) — Detailed explanation of the block structure and its components  
+- [Blockchain](Blockchain) — How blocks are linked, mining process, and chain management  
+- [Transaction](Transaction) — UTXO model, creating and validating transactions  
+- [Wallet](Wallet) — Key generation, addresses, and transaction signing  
+- [P2P Network Simulation](P2P_Simulation) — Overview of the simulated peer-to-peer network and node synchronization  
 
 ---
 
