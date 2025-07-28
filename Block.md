@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Block</h1>
+<!--StartFragment--><html><head></head><body>
 <h2>Introduction</h2>
 <p>In any blockchain system, the <strong>block</strong> is the core data structure. Blocks are responsible for storing valuable data—in most cases, this means <strong>transactions</strong>. For instance, Bitcoin blocks store validated financial transactions that form the backbone of the cryptocurrency. In addition to transactions, blocks also contain technical metadata such as timestamps, cryptographic hashes, and proof-of-work.</p>
 <p>This section will explore the structure and key functions related to blocks in our blockchain implementation.</p>
