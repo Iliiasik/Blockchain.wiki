@@ -11,7 +11,6 @@ Explore the sections below to learn more about each component of the system:
 - [Blockchain](Blockchain) — How blocks are linked, mining process, and chain management  
 - [Transaction](Transaction) — UTXO model, creating and validating transactions  
 - [Wallet](Wallet) — Key generation, addresses, and transaction signing  
-- [P2P Network Simulation](P2P_Simulation) — Overview of the simulated peer-to-peer network and node synchronization  
 
 ---
 
